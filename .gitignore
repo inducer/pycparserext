@@ -13,3 +13,5 @@ distribute*egg
 distribute*tar.gz
 lextab.py
 yacctab.py
+
+.venv
